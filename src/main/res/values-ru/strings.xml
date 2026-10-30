@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SetupScreen -->
+    <string name="setup_title">Настройка окружения</string>
+    <string name="setup_subtitle">Выберите окружения разработки и инструменты для установки (поддерживается параллельная установка)</string>
+    <string name="skip">Пропустить</string>
+    <string name="start_setup">Начать настройку</string>
+    <string name="select_all">Выбрать все</string>
+    <string name="expand">Развернуть</string>
+    <string name="collapse">Свернуть</string>
+    <string name="installed">Установлено</string>
+    <string name="operit_required">Требуется для Operit</string>
+
+    <!-- Dialog -->
+    <string name="setup_dialog_title">Предупреждение</string>
+    <string name="setup_dialog_message">Сейчас начнётся настройка окружения, это может занять время. Держите приложение на переднем плане или в плавающем окне, чтобы настройка прошла без сбоев.\n\nЕсли настройка прервётся, ничего страшного. При следующем возврате на эту страницу настройка продолжится с того места, где остановилась.</string>
+    <string name="dialog_confirm">Понятно</string>
+    <string name="dialog_cancel">Отмена</string>
+
+    <!-- Package Categories -->
+    <string name="category_nodejs_name">Окружение Node.js</string>
+    <string name="category_nodejs_desc">Окружение Node.js и фронтенд-разработки</string>
+    <string name="category_python_name">Окружение Python</string>
+    <string name="category_python_desc">Окружение разработки Python</string>
+    <string name="category_java_name">Окружение Java</string>
+    <string name="category_java_desc">Окружение разработки Java</string>
+    <string name="category_rust_name">Окружение Rust (Cargo)</string>
+    <string name="category_rust_desc">Окружение разработки Rust и менеджер пакетов</string>
+    <string name="category_go_name">Окружение Go</string>
+    <string name="category_go_desc">Окружение разработки на языке Go</string>
+    <string name="category_ssh_name">Инструменты SSH</string>
+    <string name="category_ssh_desc">SSH-клиент и инструменты парольной аутентификации</string>
+
+    <!-- Package Items -->
+    <string name="package_nodejs_name">Node.js</string>
+    <string name="package_nodejs_desc">Среда выполнения JavaScript</string>
+    <string name="package_pnpm_name">PNPM</string>
+    <string name="package_pnpm_desc">Быстрый менеджер пакетов и TypeScript</string>
+    <string name="package_python_link_name">Ссылка Python</string>
+    <string name="package_python_link_desc">Связать команду python с python3</string>
+    <string name="package_python_venv_name">Виртуальное окружение</string>
+    <string name="package_python_venv_desc">Поддержка виртуальных окружений Python</string>
+    <string name="package_python_pip_name">Pip</string>
+    <string name="package_python_pip_desc">Менеджер пакетов Python</string>
+    <string name="package_uv_name">uv</string>
+    <string name="package_uv_desc">Очень быстрый установщик пакетов Python, написанный на Rust</string>
+    <string name="package_openjdk_name">OpenJDK 17</string>
+    <string name="package_openjdk_desc">Окружение разработки Java 17</string>
+    <string name="package_gradle_name">Gradle</string>
+    <string name="package_gradle_desc">Современный инструмент автоматизации сборки</string>
+    <string name="package_rust_name">Rust &amp; Cargo</string>
+    <string name="package_rust_desc">Установить инструментарий Rust через rustup</string>
+    <string name="package_go_name">Go</string>
+    <string name="package_go_desc">Язык программирования Go</string>
+    <string name="package_ssh_client_name">SSH-клиент</string>
+    <string name="package_ssh_client_desc">Клиент SSH-подключений</string>
+    <string name="package_sshpass_name">sshpass</string>
+    <string name="package_sshpass_desc">Инструмент парольной аутентификации SSH</string>
+
+    <!-- SettingsScreen -->
+    <string name="settings_title">Настройки</string>
+    <string name="back">Назад</string>
+
+    <!-- FTP Server Section -->
+    <string name="ftp_server_title">FTP-файловый сервер</string>
+    <string name="ftp_server_stopping">Остановка…</string>
+    <string name="ftp_server_stop">Остановить</string>
+    <string name="ftp_server_start">Запустить</string>
+    <string name="ftp_server_tip">💡 Подсказка: подключитесь FTP-клиентом к указанному адресу, чтобы получить доступ к файловой системе Ubuntu</string>
+    <string name="ftp_server_suggestion">📱 Совет: включите режим плавающего окна, чтобы приложение продолжало работать и FTP-служба оставалась доступной</string>
+
+    <!-- Storage Management Section -->
+    <string name="storage_management_title">Управление хранилищем</string>
+    <string name="ubuntu_environment_size">Размер окружения Ubuntu: %s</string>
+    <string name="refresh_size_calculating">Вычисление…</string>
+    <string name="refresh_size">Обновить</string>
+    <string name="reset_environment">Сбросить</string>
+
+    <!-- Project Section -->
+    <string name="project_address_title">Репозиторий проекта</string>
+    <string name="project_name">AAswordman/OperitTerminal</string>
+    <string name="visit_project">Открыть</string>
+    <string name="check_updates">Проверить</string>
+    <string name="update_now">Обновить</string>
+
+    <!-- Reset Environment Dialog -->
+    <string name="reset_dialog_title">⚠️ Опасное действие</string>
+    <string name="reset_dialog_description">Это действие полностью удалит виртуальное окружение Ubuntu, включая:</string>
+    <string name="reset_dialog_item1">• Все установленные пакеты ПО</string>
+    <string name="reset_dialog_item2">• Пользовательские данные и файлы конфигурации</string>
+    <string name="reset_dialog_item3">• Системные файлы и настройки окружения</string>
+    <string name="reset_dialog_warning">После этого окружение Ubuntu придётся инициализировать заново, что может занять несколько минут.</string>
+    <string name="reset_dialog_ftp_warning">FTP-сервер также будет остановлен. Продолжить?</string>
+    <string name="reset_confirm">Подтвердить сброс</string>
+
+    <!-- SettingsViewModel -->
+    <string name="cache_size_default">Нажмите, чтобы вычислить</string>
+    <string name="update_status_default">Нажмите, чтобы проверить обновления</string>
+    <string name="ftp_server_not_running">FTP-сервер не запущен</string>
+    <string name="cache_calculating">Вычисление…</string>
+    <string name="cache_calculation_cancelled">Вычисление отменено</string>
+    <string name="cache_calculation_failed">Не удалось вычислить</string>
+    <string name="environment_resetting">Сброс окружения…</string>
+    <string name="environment_reset_complete">Окружение сброшено (требуется перезапуск)</string>
+    <string name="environment_reset_failed">Не удалось сбросить: %s</string>
+    <string name="checking_updates">Проверка обновлений…</string>
+    <string name="update_available">Доступно обновление: %1$s (текущая версия: %2$s)</string>
+    <string name="up_to_date">Установлена последняя версия (%s)</string>
+    <string name="update_check_failed">Не удалось проверить: %s</string>
+    <string name="ftp_server_starting">Запуск FTP-сервера…</string>
+    <string name="ftp_server_start_failed_env">Не удалось запустить (убедитесь, что окружение Ubuntu инициализировано)</string>
+    <string name="ftp_server_start_failed">Не удалось запустить: %s</string>
+    <string name="ftp_server_stopping_progress">Остановка FTP-сервера…</string>
+    <string name="ftp_server_stopped">FTP-сервер остановлен</string>
+    <string name="ftp_server_stop_failed">Не удалось остановить</string>
+    <string name="ftp_server_stop_failed_with_error">Не удалось остановить: %s</string>
+
+    <!-- TerminalHome -->
+    <string name="confirm_delete_session">Удаление сеанса</string>
+    <string name="delete_session_message">Удалить сеанс «%s»?\n\nЭто действие необратимо, все данные сеанса будут безвозвратно потеряны.</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="new_session">Новый сеанс</string>
+    <string name="close_session">Закрыть сеанс</string>
+    <string name="executing">Выполнение…</string>
+    <string name="interrupt_key">Ctrl+C</string>
+    <string name="interrupt">Прервать</string>
+    <string name="environment_setup">Настройка окружения</string>
+    <string name="terminal_exited_with_code">Терминал завершился с кодом %1$d</string>
+    <string name="settings">Настройки</string>
+
+    <!-- Additional new strings -->
+    <string name="initializing">Инициализация…</string>
+    <string name="new_version_found">Найдена новая версия: %1$s</string>
+    <string name="update_check_failed_short">Не удалось проверить обновления</string>
+    <string name="cannot_open_browser">Не удалось открыть браузер</string>
+    <string name="ftp_server_running_info">FTP-сервер работает\nАдрес: %1$s:%2$s\nИмя пользователя: %3$s\nПароль: %4$s\nКорневой каталог: файловая система Ubuntu</string>
+    <string name="unknown_session">Неизвестный сеанс</string>
+
+    <!-- SSH Tools Check -->
+    <string name="ssh_tools_missing_title">Инструменты SSH не установлены</string>
+    <string name="ssh_tools_missing_message">Для включения SSH-соединения требуются следующие инструменты:\n\n• ssh — SSH-клиент\n• sshpass — инструмент парольной аутентификации SSH\n\nПерейдите на страницу «Настройка окружения», чтобы установить инструменты SSH.</string>
+    <string name="go_to_setup">Перейти к настройке</string>
+    <string name="checking_ssh_tools">Проверка инструментов SSH…</string>
+
+    <!-- Shared TMP Settings -->
+    <string name="shared_tmp_title">Общий временный каталог</string>
+    <string name="shared_tmp_enabled_desc">Включено — Android и Ubuntu используют общий каталог /tmp</string>
+    <string name="shared_tmp_disabled_desc">Отключено — Ubuntu использует отдельный каталог /tmp</string>
+    <string name="shared_tmp_note">Примечание: на некоторых устройствах в общем режиме возможны проблемы совместимости. Если возникают ошибки, попробуйте отключить этот параметр</string>
+
+    <string name="chroot_mode_title">Режим chroot</string>
+    <string name="chroot_mode_enabled_desc">Включено — запуск Ubuntu через chroot (требуются root-права)</string>
+    <string name="chroot_mode_disabled_desc">Отключено — запуск Ubuntu через proot</string>
+    <string name="chroot_mode_note">Примечание: в режиме chroot в окружение Ubuntu монтируются /proc, /sys, /dev (включая /dev/pts), поэтому владельцам root-прав стоит быть осторожными. Кроме того, для этого режима устройство должно быть рутировано, а приложению нужно выдать root-права, иначе запуск может не удаться</string>
+    <string name="chroot_mount_check">Проверить монтирования</string>
+    <string name="chroot_mount_unmount">Размонтировать</string>
+    <string name="chroot_mount_status_idle">Монтирования chroot ещё не проверялись</string>
+    <string name="chroot_mount_status_checking">Проверка монтирований chroot…</string>
+    <string name="chroot_mount_status_unmounting">Размонтирование монтирований chroot…</string>
+    <string name="chroot_mount_status_none">Активных жёстких монтирований chroot не обнаружено</string>
+    <string name="chroot_mount_status_detected">Обнаружено жёстких монтирований chroot: %1$d</string>
+    <string name="chroot_mount_status_unmounted">Размонтировано жёстких монтирований chroot: %1$d</string>
+    <string name="chroot_mount_status_failed">Не удалось выполнить монтирование: %1$s</string>
+    <string name="chroot_mount_details_title">Текущие точки монтирования:</string>
+
+    <!-- SSH Settings -->
+    <string name="ssh_enable_title">Включить SSH-соединение</string>
+    <string name="ssh_use_remote_desc">Используется удалённый SSH-терминал</string>
+    <string name="ssh_use_local_desc">Используется локальный терминал</string>
+    <string name="ssh_reverse_mount_enabled">✓ Обратное монтирование включено</string>
+    <string name="ssh_reverse_mount_desc">Удалённая сторона может обращаться к локальным файлам через ~/storage и ~/sdcard</string>
+    <string name="ssh_config_required">Сначала настройте SSH-соединение</string>
+    <string name="openssh_missing_title">Не установлен OpenSSH Server</string>
+    <string name="openssh_missing_desc">Для обратного монтирования требуются следующие компоненты:</string>
+    <string name="openssh_local_component">✓ Локально (Android): openssh-server</string>
+    <string name="openssh_go_to_install">  → Перейдите в «Настройку окружения», чтобы установить</string>
+    <string name="openssh_remote_component">✓ Удалённый сервер: sshfs</string>
+    <string name="openssh_remote_install">  → Выполните на удалённом сервере:</string>
+    <string name="openssh_install_ubuntu_cmd">     apt install sshfs  # Ubuntu/Debian</string>
+    <string name="openssh_install_centos_cmd">     yum install fuse-sshfs  # CentOS/RHEL</string>
+    <string name="openssh_install_button">Установить openssh-server</string>
+
+    <!-- Font Settings -->
+    <string name="font_settings_title">Настройки шрифта терминала</string>
+    <string name="font_size_title">Размер шрифта</string>
+    <string name="target_fps_title">Частота кадров отрисовки</string>
+    <string name="font_path_title">Путь к файлу шрифта</string>
+    <string name="font_name_title">Имя системного шрифта</string>
+    <string name="font_not_set">Не задано (используется шрифт по умолчанию)</string>
+    <string name="font_reset_default">Сбросить к значениям по умолчанию</string>
+    <string name="font_size_dialog_title">Задать размер шрифта</string>
+    <string name="font_size_label">Размер шрифта (sp)</string>
+    <string name="target_fps_dialog_title">Задать частоту кадров отрисовки</string>
+    <string name="target_fps_label">Целевая частота кадров (FPS)</string>
+    <string name="target_fps_hint">Диапазон: 15-120. Рекомендуется 30-60. Чем выше значение, тем плавнее, но тем больше энергопотребление.</string>
+    <string name="font_path_dialog_title">Задать путь к файлу шрифта</string>
+    <string name="font_path_label">Путь к файлу шрифта</string>
+    <string name="font_path_hint">Оставьте пустым, чтобы использовать шрифт по умолчанию</string>
+    <string name="font_name_dialog_title">Задать имя системного шрифта</string>
+    <string name="font_name_label">Имя системного шрифта</string>
+    <string name="font_name_placeholder">например: monospace, serif, sans-serif</string>
+    <string name="font_name_hint">Оставьте пустым, чтобы использовать шрифт по умолчанию. Частые значения: monospace, serif, sans-serif</string>
+
+    <!-- Virtual Keyboard Settings -->
+    <string name="virtual_keyboard_settings_title">Настройки виртуальных клавиш</string>
+    <string name="virtual_keyboard_custom_title">Настройка двух рядов клавиш</string>
+    <string name="virtual_keyboard_dialog_title">Изменение двух рядов клавиш</string>
+    <string name="virtual_keyboard_reset_default">Восстановить по умолчанию</string>
+    <string name="virtual_keyboard_row_one">Ряд 1</string>
+    <string name="virtual_keyboard_row_two">Ряд 2</string>
+    <string name="virtual_keyboard_key_label">Отображаемый текст</string>
+    <string name="virtual_keyboard_key_value">Отправляемое значение</string>
+    <string name="virtual_keyboard_action_send">Отправить</string>
+    <string name="virtual_keyboard_action_ctrl">CTRL</string>
+    <string name="virtual_keyboard_action_alt">ALT</string>
+    <string name="virtual_keyboard_value_hint">Поддерживаются Escape-последовательности: \\e (ESC), \\t (Tab), \\n, \\r, \\\\.</string>
+
+    <!-- Source Management -->
+    <string name="source_management_title">Управление источниками ПО</string>
+    <string name="source_current">Текущий источник: %s</string>
+    <string name="select_source_title">Выбор источника %s</string>
+
+    <!-- Common Actions -->
+    <string name="confirm">Подтвердить</string>
+    <string name="add">Добавить</string>
+    <string name="delete_source">Удалить</string>
+    <string name="add_custom_source_title">Добавить свой источник %s</string>
+    <string name="source_name_label">Название источника</string>
+    <string name="source_url_label">Адрес источника</string>
+    <string name="terminal_accessibility_line">Строка %1$d: %2$s</string>
+    <string name="terminal_accessibility_session_tab">Сеанс «%1$s»</string>
+    <string name="terminal_accessibility_current_session_tab">Текущий сеанс «%1$s»</string>
+    <string name="terminal_accessibility_close_session_tab">Закрыть сеанс «%1$s»</string>
+</resources>
