@@ -2,6 +2,7 @@ package com.ai.assistance.operit.terminal.utils
 
 import android.content.Context
 import android.util.Log
+import com.ai.assistance.operit.terminal.R
 import com.ai.assistance.operit.terminal.provider.filesystem.PRootMountMapping
 import com.ai.assistance.operit.terminal.data.SSHConfig
 import kotlinx.coroutines.Dispatchers
@@ -154,14 +155,14 @@ class SSHDServerManager private constructor(private val context: Context) {
      */
     fun getServerInfo(): String {
         return if (isServerRunning() && currentConfig != null) {
-            """
-            SSHD服务器运行中
-            端口: ${currentConfig!!.localSshPort}
-            用户名: ${currentConfig!!.localSshUsername}
-            根目录: ${PRootMountMapping.currentEmulatedStoragePath()} (/sdcard)
-            """.trimIndent()
+            context.getString(
+                R.string.l10n_terminal_sshd_server_running_info,
+                currentConfig!!.localSshPort,
+                currentConfig!!.localSshUsername,
+                PRootMountMapping.currentEmulatedStoragePath()
+            )
         } else {
-            "SSHD服务器未运行"
+            context.getString(R.string.l10n_terminal_sshd_server_not_running)
         }
     }
 }

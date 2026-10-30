@@ -2,6 +2,7 @@ package com.ai.assistance.operit.terminal.utils
 
 import android.content.Context
 import android.content.SharedPreferences
+import com.ai.assistance.operit.terminal.R
 import com.ai.assistance.operit.terminal.data.MirrorSource
 import com.ai.assistance.operit.terminal.data.PackageManagerType
 import kotlinx.serialization.encodeToString
@@ -14,34 +15,34 @@ class SourceManager(context: Context) {
 
     // 定义所有内置的源
     private val builtInAptSources = listOf(
-        MirrorSource("tuna_apt", "清华源", "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/", true),
-        MirrorSource("bfsu_apt", "北外源", "https://mirrors.bfsu.edu.cn/ubuntu-ports/", true),
-        MirrorSource("aliyun_apt", "阿里源", "https://mirrors.aliyun.com/ubuntu-ports/", true),
-        MirrorSource("ustc_apt", "中科大源", "https://mirrors.ustc.edu.cn/ubuntu-ports/", true),
-        MirrorSource("official_apt", "官方源", "http://ports.ubuntu.com/ubuntu-ports/", false)
+        MirrorSource("tuna_apt", context.getString(R.string.l10n_terminal_mirror_tuna), "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/", true),
+        MirrorSource("bfsu_apt", context.getString(R.string.l10n_terminal_mirror_bfsu), "https://mirrors.bfsu.edu.cn/ubuntu-ports/", true),
+        MirrorSource("aliyun_apt", context.getString(R.string.l10n_terminal_mirror_aliyun), "https://mirrors.aliyun.com/ubuntu-ports/", true),
+        MirrorSource("ustc_apt", context.getString(R.string.l10n_terminal_mirror_ustc), "https://mirrors.ustc.edu.cn/ubuntu-ports/", true),
+        MirrorSource("official_apt", context.getString(R.string.l10n_terminal_mirror_official), "http://ports.ubuntu.com/ubuntu-ports/", false)
     )
 
     private val builtInPipSources = listOf(
-        MirrorSource("tuna_pip", "清华源", "https://pypi.tuna.tsinghua.edu.cn/simple", true),
-        MirrorSource("bfsu_pip", "北外源", "https://mirrors.bfsu.edu.cn/pypi/web/simple", true),
-        MirrorSource("aliyun_pip", "阿里源", "https://mirrors.aliyun.com/pypi/simple/", true),
-        MirrorSource("ustc_pip", "中科大源", "https://pypi.mirrors.ustc.edu.cn/simple/", true),
-        MirrorSource("official_pip", "官方源", "https://pypi.org/simple", true)
+        MirrorSource("tuna_pip", context.getString(R.string.l10n_terminal_mirror_tuna), "https://pypi.tuna.tsinghua.edu.cn/simple", true),
+        MirrorSource("bfsu_pip", context.getString(R.string.l10n_terminal_mirror_bfsu), "https://mirrors.bfsu.edu.cn/pypi/web/simple", true),
+        MirrorSource("aliyun_pip", context.getString(R.string.l10n_terminal_mirror_aliyun), "https://mirrors.aliyun.com/pypi/simple/", true),
+        MirrorSource("ustc_pip", context.getString(R.string.l10n_terminal_mirror_ustc), "https://pypi.mirrors.ustc.edu.cn/simple/", true),
+        MirrorSource("official_pip", context.getString(R.string.l10n_terminal_mirror_official), "https://pypi.org/simple", true)
     )
     
     private val builtInNpmSources = listOf(
-        MirrorSource("taobao_npm", "淘宝源", "https://registry.npmmirror.com/", true),
-        MirrorSource("tencent_npm", "腾讯源", "https://mirrors.cloud.tencent.com/npm/", true),
-        MirrorSource("huawei_npm", "华为源", "https://repo.huaweicloud.com/repository/npm/", true),
-        MirrorSource("official_npm", "官方源", "https://registry.npmjs.org/", true)
+        MirrorSource("taobao_npm", context.getString(R.string.l10n_terminal_mirror_taobao), "https://registry.npmmirror.com/", true),
+        MirrorSource("tencent_npm", context.getString(R.string.l10n_terminal_mirror_tencent), "https://mirrors.cloud.tencent.com/npm/", true),
+        MirrorSource("huawei_npm", context.getString(R.string.l10n_terminal_mirror_huawei), "https://repo.huaweicloud.com/repository/npm/", true),
+        MirrorSource("official_npm", context.getString(R.string.l10n_terminal_mirror_official), "https://registry.npmjs.org/", true)
     )
     
     private val builtInRustSources = listOf(
-        MirrorSource("ustc_rust", "中科大源", "https://mirrors.ustc.edu.cn/rust-static", true),
-        MirrorSource("tuna_rust", "清华源", "https://mirrors.tuna.tsinghua.edu.cn/rustup", true),
-        MirrorSource("bfsu_rust", "北外源", "https://mirrors.bfsu.edu.cn/rustup", true),
-        MirrorSource("sjtu_rust", "上海交大源", "https://mirrors.sjtug.sjtu.edu.cn/rust-static", true),
-        MirrorSource("official_rust", "官方源", "https://static.rust-lang.org", true)
+        MirrorSource("ustc_rust", context.getString(R.string.l10n_terminal_mirror_ustc), "https://mirrors.ustc.edu.cn/rust-static", true),
+        MirrorSource("tuna_rust", context.getString(R.string.l10n_terminal_mirror_tuna), "https://mirrors.tuna.tsinghua.edu.cn/rustup", true),
+        MirrorSource("bfsu_rust", context.getString(R.string.l10n_terminal_mirror_bfsu), "https://mirrors.bfsu.edu.cn/rustup", true),
+        MirrorSource("sjtu_rust", context.getString(R.string.l10n_terminal_mirror_sjtu), "https://mirrors.sjtug.sjtu.edu.cn/rust-static", true),
+        MirrorSource("official_rust", context.getString(R.string.l10n_terminal_mirror_official), "https://static.rust-lang.org", true)
     )
 
     // 获取自定义源
