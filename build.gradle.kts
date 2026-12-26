@@ -51,6 +51,11 @@ android {
         aidl = true
         compose = true
     }
+    testOptions {
+        // Run instrumentation with the same target SDK as the consuming Operit app.
+        targetSdk = 34
+        unitTests.isReturnDefaultValues = true
+    }
     packaging {
         resources {
             excludes += setOf(
@@ -76,6 +81,10 @@ kotlin {
 }
 
 dependencies {
+    testImplementation(libs.junit)
+    androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.test.runner)
+
     implementation(libs.androidx.core.ktx)
     implementation(platform(libs.compose.bom))
     implementation(libs.compose.ui)
